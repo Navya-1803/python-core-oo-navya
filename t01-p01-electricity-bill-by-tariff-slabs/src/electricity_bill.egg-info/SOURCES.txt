@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-src/electricity_bill/__init__.py
-src/electricity_bill/bill.py
-src/electricity_bill.egg-info/PKG-INFO
-src/electricity_bill.egg-info/SOURCES.txt
-src/electricity_bill.egg-info/dependency_links.txt
-src/electricity_bill.egg-info/top_level.txt
-tests/test_bill.py
