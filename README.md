@@ -194,28 +194,6 @@ Each problem is maintained in a separate directory. Each topic is organized usin
 
 ---
 
-# Upcoming Study Roadmap
-
-The following topics will be studied in detail to develop a complete understanding of Python and the concepts used throughout the completed problems.
-
-| Phase | Topics | Coverage |
-|---|---|---|
-| 1 | Python Fundamentals | Execution, variables, objects, data types, strings, conditions, loops |
-| 2 | Core Data Structures | Lists, tuples, dictionaries, sets, deque, collection utilities |
-| 3 | Comprehensions and Iteration | Comprehensions, iterators, generators, lazy evaluation |
-| 4 | Functions | Arguments, scope, `*args`, `**kwargs`, closures, decorators |
-| 5 | Type System | Type hints, typing module, validation, Decimal |
-| 6 | Modules and Packages | Imports, packages, circular imports, dynamic imports |
-| 7 | Environments and Dependencies | Virtual environments, pip, uv, pyproject.toml, dependency security |
-| 8 | Object-Oriented Python | Classes, objects, properties, special methods, equality, hashing |
-| 9 | Inheritance and Design | Inheritance, MRO, mixins, composition, ABC, design patterns |
-| 10 | Polymorphism | Duck typing, strategies, factories, registries |
-| 11 | Dataclasses | Fields, defaults, validation, frozen objects, serialization, event sourcing |
-| 12 | Exception Handling | Exceptions, custom exceptions, chaining, logging, cleanup, ExceptionGroup, Saga |
-| 13 | Supporting Python Concepts | Standard library, file handling, JSON, CSV, code quality, project architecture |
-
----
-
 ## Development Workflow
 
 ### Branching Strategy
