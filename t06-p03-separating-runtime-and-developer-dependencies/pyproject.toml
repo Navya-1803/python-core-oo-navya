@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runtime-demo"
+version = "1.0.0"
+description = "Demonstration of runtime and developer dependencies"
+requires-python = ">=3.14"
+dependencies = [
+    "requests"
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "mypy"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
