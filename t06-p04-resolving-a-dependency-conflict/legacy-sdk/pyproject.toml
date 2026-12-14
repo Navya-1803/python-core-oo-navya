@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "legacy-sdk"
-version = "1.0.0"
-description = "Legacy internal SDK"
+version = "1.1.0"
+description = "Updated legacy internal SDK"
 requires-python = ">=3.14"
 dependencies = [
-    "urllib3<2"
+    "urllib3>=2"
 ]
 
 [tool.setuptools.packages.find]
